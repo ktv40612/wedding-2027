@@ -78,8 +78,16 @@
   </div>
 
   <section class="section alt" id="seating">
-    <p class="section-label reveal">座位表</p>
-    <p class="details-note reveal">座位表準備中，敬請期待。</p>
+    <p class="section-label reveal">座位查詢</p>
+    <div class="seat-finder reveal">
+      <p class="seat-copy">輸入您的姓名，查詢婚宴的桌號與位置。</p>
+      <form class="seat-form" autocomplete="off">
+        <label class="seat-label" for="seat-name">姓名</label>
+        <input id="seat-name" type="text" name="seatname" placeholder="請輸入中文全名" enterkeyhint="search" required>
+        <button type="submit">查詢</button>
+      </form>
+      <div class="seat-result" aria-live="polite"></div>
+    </div>
   </section>
 
   <div class="photo-band band-1 protect">
@@ -203,5 +211,7 @@
 </footer>
 
 <script src="script.js"></script>
+<script src="seat-data.js?v=1229"></script>
+<script src="seat.js?v=1"></script>
 </body>
 </html>

@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>座位查詢 — 大成 &amp; 奕鈞</title>
+<meta name="description" content="大成 &amp; 奕鈞 婚禮座位查詢 · 2027.01.10">
+<meta name="robots" content="noindex, nofollow">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=LXGW+WenKai+TC:wght@400;700&family=Noto+Serif+TC:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../styles.css">
+</head>
+<body class="rsvp-body">
+
+<div class="rsvp-page seat-page">
+
+  <nav class="rsvp-nav">
+    <a href="../">← 大成 &amp; 奕鈞 · 2027.01.10</a>
+  </nav>
+
+  <h1 class="rsvp-title">座位查詢</h1>
+
+  <p class="rsvp-meta">
+    <strong>2027 年 1 月 10 日（日）午宴</strong><br>
+    台北萬豪 八樓 Garden Villa<br>
+    12:00 開放入席，12:30 準時開始
+  </p>
+
+  <div class="seat-finder">
+    <p class="seat-copy">輸入您的姓名，查詢婚宴的桌號與位置。</p>
+    <form class="seat-form" autocomplete="off">
+      <label class="seat-label" for="seat-name">姓名</label>
+      <input id="seat-name" type="text" name="seatname" placeholder="請輸入中文全名" enterkeyhint="search" required>
+      <button type="submit">查詢</button>
+    </form>
+    <div class="seat-result" aria-live="polite"></div>
+  </div>
+
+</div>
+
+<script src="../seat-data.js?v=1229"></script>
+<script src="../seat.js?v=1"></script>
+</body>
+</html>
