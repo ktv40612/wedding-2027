@@ -774,6 +774,13 @@ body{
   color:var(--red);
   overflow-wrap:anywhere;
 }
+.seat-who{
+  font-size:0.875rem;
+  letter-spacing:.08em;
+  color:var(--ink-dim);
+  margin:1.5rem 0 0.75rem;
+}
+.seat-miss + .seat-card, .seat-miss + .seat-who{margin-top:1.25rem;}
 .seat-card{
   display:block;
   width:100%;
