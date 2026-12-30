@@ -25,8 +25,9 @@ def keys_for(name):
     base = re.sub(r"[①②③④⑤]+$", "", base).strip()
     base = re.sub(r"\s*\d+$", "", base).strip()          # 「光榮分校 1」→「光榮分校」
     out.add(base)
-    if "夫婦" in base:
-        out.add(base.split("夫婦")[0])
+    for w in ("夫婦", "全家"):          # 「徐○○全家」「○○夫婦」也能用本人姓名查
+        if w in base:
+            out.add(base.split(w)[0])
     if base.endswith("分校"):
         out.add(base[:-2])
     toks = base.split()
