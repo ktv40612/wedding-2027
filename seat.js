@@ -72,7 +72,7 @@
         const img = new Image();
         img.className = 'seat-card';
         img.alt = '您的座位在' + label(id);
-        img.src = base + 'assets/seat/' + id + '.jpg?v=3';   // 換圖時把數字加 1，手機才不會看到暫存的舊圖
+        img.src = base + 'assets/seat/' + id + '.jpg?v=4';   // 換圖時把數字加 1，手機才不會看到暫存的舊圖
         out.append(img);
       }
       if (shown.length) input.blur();
